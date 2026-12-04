@@ -1,0 +1,6 @@
+{
+  "name": "NEXORA — Curated Flagship Technology",
+  "description": "Futuristic editorial technology ecommerce storefront featuring curated devices, interactive PC builder, and flagship offers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
